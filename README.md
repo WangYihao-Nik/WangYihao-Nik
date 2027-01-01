@@ -1,1 +1,1 @@
-![Yihao WANG · Hopelessly hooked on AI.](assets/geometry.png)
+![Yihao WANG · I'm crazy about AI.](assets/geometry.png)
